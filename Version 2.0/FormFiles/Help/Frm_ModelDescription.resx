@@ -1,0 +1,164 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!--
+    Microsoft ResX Schema
+
+    Version 2.0
+
+    The primary goals of this format is to allow a simple XML format
+    that is mostly human readable. The generation and parsing of the
+    various data types are done through the TypeConverter classes
+    associated with the data types.
+
+    Example:
+
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+
+    There are any number of "resheader" rows that contain simple
+    name/value pairs.
+
+    Each data row contains a name, and value. The row also contains a
+    type or mimetype. Type corresponds to a .NET class that support
+    text/value conversion through the TypeConverter architecture.
+    Classes that don't support this are serialized and stored with the
+    mimetype set.
+
+    The mimetype is used for serialized objects, and tells the
+    ResXResourceReader how to depersist the object. This is currently not
+    extensible. For a given mimetype the value must be set accordingly:
+
+    Note - application/x-microsoft.net.object.binary.base64 is the format
+    that the ResXResourceWriter will generate, however the reader can
+    read any of the formats listed below.
+
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="richTextBox2.Text" xml:space="preserve">
+    <value>1. 燃料类型与消耗量
+    化石燃料燃烧产生的二氧化碳排放量等于核算边界内所有移动源以及固定源化石燃料燃烧产生的二氧化碳排放量的加总，来源于过往车辆燃料燃烧及服务区的加油站、加气站等，按公式（1）计算：
+        E燃烧=E移动源+E固定源            （1）
+    式中：E燃烧为核算和报告年度内化石燃料燃烧产生的二氧化碳排放量，以吨二氧化碳（tCO2）计； E移动源为核算和报告年度内所有移动源化石燃料燃烧产生的CO2排放量，以吨二氧化碳（tCO2）计；E固定源为核算和报告年度内所有固定源化石燃料燃烧产生的CO₂排放量，以吨二氧化碳（tCO2）计。
+    高速公路管理服务设施运营期间的化石燃料消耗以柴油、汽油和天然气为主。移动源与固定源的排放计算均采用公式（2）：
+        E移动源/固定源=∑ADi × EFi             （2）
+    式中：∑ADi为核算和报告年度内所有移动源燃烧第i种化石燃料的活动数据，单位为吉焦（GJ）；EFi为第i种化石燃料的二氧化碳排放因子，以吨二氧化碳每吉焦（tCO2/GJ）计； i为燃烧的化石燃料品种。
+2. 活动数据获取计算
+    由于加油站加气站在运营过程中泄露的能源较低，且不易被测量，管理服务设施燃料燃烧碳排放计算仅考虑移动车辆消耗的能源排放量。通过现场检测和报表记录，获取车辆数量及分布情况，并按公式（3）计算它们的活动数据 ：
+        ADi=FCi × NCVi            （3）
+    式中：ADi为报告主体报告年度所有移动源（或固定源）燃烧第i种化石燃料的实物量，对固体或液体燃料，单位为吨（t）；对气体燃料，单位为万立方米（104 Nm3）；FCi 为第i种化石燃料的平均低位发热量，对固体或液体燃料，单位为吉焦每吨（GJ/t)；对气体燃料，单位为吉焦每万立方米（GJ/10⁴m³）。
+    车辆的碳排放量需要根据单位行驶里程化石燃料消耗量和相应行驶里程估算，液体燃料、气体燃料分别按公式（4）、公式（5）计算：
+        FCi=∑(ki,l × OCi,l × ρi) × 10-5             （4）
+        FCi=∑(ki,l × OCi,l ) × 10-6                   （5）
+    式中：FCi为核算和报告年度内车辆消耗的第i种化石燃料的量，对于液体燃料，单位为吨（t）；对于气体燃料，单位为万立方米（104 Nm3）； ki,l 为核算和报告年度内第l个型号的全部车辆的总行驶里程，单位为公里（km）； OCi,l 为核算和报告年度内第l个型号车辆的百公里燃油（气）量，对于液体燃料，单位为升每百公里（L/100km）；对于气体燃料，单位为立方米每百公里（m3/100km）；ρi为核算和报告年度内第i种化石燃料的密度，汽油为0.73kg/L，柴油为0.84kg/L；i为燃烧的化石燃料品种；l为车辆的型号。
+    化石燃料的二氧化碳排放因子按公式（6）计算：
+        EFi=CCi × OFi × 44/12                             （6）
+式中，CCi为第i种化石燃料的单位热值含碳量，以吨碳每吉焦（tC/GJ）计；OFi为第i种化石燃料的碳氧化率，以百分比（%）表示；44/12为二氧化碳与碳的相对分子质量之比。
+</value>
+  </data>
+  <data name="richTextBox1.Text" xml:space="preserve">
+    <value>1. 购入电力、输出电力产生的排放
+    服务区消费的购入电力所产生的二氧化碳排放量按公式（7）计算： 
+        E购入电=AD购入电 × EF电力               （7） 
+    式中，E购入电为购入电力所产生的二氧化碳排放量，以吨二氧化碳(tCO2)计；AD购入电为核算和报告年度内的外购电力，单位为兆瓦时（MW·h）；EF电力为全国电力平均二氧化碳排放因子，以吨二氧化碳每兆瓦时[tCO2/(MW·h)]计。
+    服务区输出的电力所产生的二氧化碳排放量按公式（8）计算：
+         E输出电=AD输出电 × EF电力          （8）
+    式中，E输出电为输出的电力所产生的二氧化碳排放量，以吨二氧化碳（tCO2）计；AD输出电为核算和报告年度内的输出电力，单位为兆瓦时（MW·h）；EF电力为全国电力平均二氧化碳排放因子，以吨二氧化碳每兆瓦时[tCO2/(MW·h)]计。 
+</value>
+  </data>
+  <data name="richTextBox3.Text" xml:space="preserve">
+    <value>2. 购入热力、输出热力产生的排放
+    服务区消费的购入热力所产生的二氧化碳排放量按公式（9）计算：
+        E购入热=AD购入热 × EF热力                  （9）
+     式中，E购入热为购入的热力所产生的二氧化碳排放量，以吨二氧化碳（tCO2）计；AD购入热为核算和报告年度内的外购热力，单位为吉焦（GJ）；EF热力为热力消费的排放因子，以吨二氧化碳每吉焦（tCO2/GJ）计, 供热的CO2排放因子暂按 0.11tCO2/GJ计。
+    服务区输出的热力所产生的二氧化碳排放量按公式（10）计算：
+        E输出热=AD输出热 × EF热力                （10）
+    式中，E输出热为输出的热力所产生的二氧化碳排放量，以吨二氧化碳（tCO2）计；AD输出热为核算和报告年度内的输出热力，单位为吉焦（GJ）；EF热力为热力消费的排放因子，以吨二氧化碳每吉焦（tCO2/GJ）计。
+    其中，以质量单位计量的热水可按公式（11）转换为热量单位：
+         AD热水=Maw ×（Tw – 20） × 4.1868 × 10-3        （11） 
+    式中，AD热水为热水的热量，单位为吉焦（GJ）；Maw为热水的质量，单位为吨（t）；Tw为热水温度，单位为摄氏度（℃)；4.1868为水在常温常压下的比热容，单位为千焦每千克摄氏度[kJ/(kg·℃]。
+</value>
+  </data>
+</root>

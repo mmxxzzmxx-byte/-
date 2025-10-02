@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="FormFiles\CarbonEimissionPrediction\Frm_ModelDesc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormFiles\CarbonEimissionPrediction\Frm_OptimizationAlgorithm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormFiles\CarbonEimissionPrediction\Frm_PlanningYearParameters.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormFiles\CarbonEimissionPrediction\Frm_PotentialEstimation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormFiles\CarbonEimissionPrediction\Frm_SceneSettings.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormFiles\Other\Frm_Plot.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormFiles\CalCarbonEmission\Frm_CalServiceAreaCarbonEmission.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormFiles\Frm_Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormFiles\Frm_Main.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormFiles\Other\Frm_CarbonEmissionVisualization.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormFiles\Other\Frm_UserPrivilegeManagement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormFiles\Help\Frm_ModelDescription.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormFiles\Factors\Frm_EmissionFactor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormFiles\Factors\Frm_FuelConsumptionRate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormFiles\Other\Frm_ModifyTable.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormFiles\Other\Frm_ReadFile.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormFiles\CalCarbonEmission\Frm_CalTollStationCarbonEmission.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormFiles\CalCarbonEmission\Frm_CalManagementCenterCarbonEmission.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormFiles\Other\Frm_PivotTable.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormFiles\Other\Frm_StatisticResult.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormFiles\Factors\Frm_UnitConversion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormFiles\Help\Frm_About.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Update="Properties\Resources.resx">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+</Project>

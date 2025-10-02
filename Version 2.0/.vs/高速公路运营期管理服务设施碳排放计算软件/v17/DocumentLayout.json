@@ -1,0 +1,124 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u5FAE\u4FE1\\xwechat_files\\wxid_5n32rtfco2wl22_9c6f\\msg\\file\\2025-08\\Version 2.0\\Version 2.0\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{15ABE050-BC65-4801-A025-873D174CC5F2}|CarbonEmissionOptimizationSystem.csproj|d:\\\u5FAE\u4FE1\\xwechat_files\\wxid_5n32rtfco2wl22_9c6f\\msg\\file\\2025-08\\version 2.0\\version 2.0\\formfiles\\frm_main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{15ABE050-BC65-4801-A025-873D174CC5F2}|CarbonEmissionOptimizationSystem.csproj|solutionrelative:formfiles\\frm_main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15ABE050-BC65-4801-A025-873D174CC5F2}|CarbonEmissionOptimizationSystem.csproj|d:\\\u5FAE\u4FE1\\xwechat_files\\wxid_5n32rtfco2wl22_9c6f\\msg\\file\\2025-08\\version 2.0\\version 2.0\\formfiles\\frm_main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15ABE050-BC65-4801-A025-873D174CC5F2}|CarbonEmissionOptimizationSystem.csproj|solutionrelative:formfiles\\frm_main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15ABE050-BC65-4801-A025-873D174CC5F2}|CarbonEmissionOptimizationSystem.csproj|d:\\\u5FAE\u4FE1\\xwechat_files\\wxid_5n32rtfco2wl22_9c6f\\msg\\file\\2025-08\\version 2.0\\version 2.0\\formfiles\\calcarbonemission\\frm_calserviceareacarbonemission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15ABE050-BC65-4801-A025-873D174CC5F2}|CarbonEmissionOptimizationSystem.csproj|solutionrelative:formfiles\\calcarbonemission\\frm_calserviceareacarbonemission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15ABE050-BC65-4801-A025-873D174CC5F2}|CarbonEmissionOptimizationSystem.csproj|d:\\\u5FAE\u4FE1\\xwechat_files\\wxid_5n32rtfco2wl22_9c6f\\msg\\file\\2025-08\\version 2.0\\version 2.0\\formfiles\\factors\\frm_unitconversion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15ABE050-BC65-4801-A025-873D174CC5F2}|CarbonEmissionOptimizationSystem.csproj|solutionrelative:formfiles\\factors\\frm_unitconversion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15ABE050-BC65-4801-A025-873D174CC5F2}|CarbonEmissionOptimizationSystem.csproj|d:\\\u5FAE\u4FE1\\xwechat_files\\wxid_5n32rtfco2wl22_9c6f\\msg\\file\\2025-08\\version 2.0\\version 2.0\\formfiles\\calcarbonemission\\frm_calserviceareacarbonemission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{15ABE050-BC65-4801-A025-873D174CC5F2}|CarbonEmissionOptimizationSystem.csproj|solutionrelative:formfiles\\calcarbonemission\\frm_calserviceareacarbonemission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15ABE050-BC65-4801-A025-873D174CC5F2}|CarbonEmissionOptimizationSystem.csproj|d:\\\u5FAE\u4FE1\\xwechat_files\\wxid_5n32rtfco2wl22_9c6f\\msg\\file\\2025-08\\version 2.0\\version 2.0\\methods\\calcarbonemission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15ABE050-BC65-4801-A025-873D174CC5F2}|CarbonEmissionOptimizationSystem.csproj|solutionrelative:methods\\calcarbonemission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Frm_Main.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\\u5FAE\u4FE1\\xwechat_files\\wxid_5n32rtfco2wl22_9c6f\\msg\\file\\2025-08\\Version 2.0\\Version 2.0\\FormFiles\\Frm_Main.cs",
+              "RelativeDocumentMoniker": "FormFiles\\Frm_Main.cs",
+              "ToolTip": "D:\\\u5FAE\u4FE1\\xwechat_files\\wxid_5n32rtfco2wl22_9c6f\\msg\\file\\2025-08\\Version 2.0\\Version 2.0\\FormFiles\\Frm_Main.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "FormFiles\\Frm_Main.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T02:18:46.953Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Frm_UnitConversion.cs",
+              "DocumentMoniker": "D:\\\u5FAE\u4FE1\\xwechat_files\\wxid_5n32rtfco2wl22_9c6f\\msg\\file\\2025-08\\Version 2.0\\Version 2.0\\FormFiles\\Factors\\Frm_UnitConversion.cs",
+              "RelativeDocumentMoniker": "FormFiles\\Factors\\Frm_UnitConversion.cs",
+              "ToolTip": "D:\\\u5FAE\u4FE1\\xwechat_files\\wxid_5n32rtfco2wl22_9c6f\\msg\\file\\2025-08\\Version 2.0\\Version 2.0\\FormFiles\\Factors\\Frm_UnitConversion.cs",
+              "RelativeToolTip": "FormFiles\\Factors\\Frm_UnitConversion.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAkwD4AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T02:10:23.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Frm_CalServiceAreaCarbonEmission.cs",
+              "DocumentMoniker": "D:\\\u5FAE\u4FE1\\xwechat_files\\wxid_5n32rtfco2wl22_9c6f\\msg\\file\\2025-08\\Version 2.0\\Version 2.0\\FormFiles\\CalCarbonEmission\\Frm_CalServiceAreaCarbonEmission.cs",
+              "RelativeDocumentMoniker": "FormFiles\\CalCarbonEmission\\Frm_CalServiceAreaCarbonEmission.cs",
+              "ToolTip": "D:\\\u5FAE\u4FE1\\xwechat_files\\wxid_5n32rtfco2wl22_9c6f\\msg\\file\\2025-08\\Version 2.0\\Version 2.0\\FormFiles\\CalCarbonEmission\\Frm_CalServiceAreaCarbonEmission.cs",
+              "RelativeToolTip": "FormFiles\\CalCarbonEmission\\Frm_CalServiceAreaCarbonEmission.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAArwB8AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T02:06:29.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Frm_CalServiceAreaCarbonEmission.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\\u5FAE\u4FE1\\xwechat_files\\wxid_5n32rtfco2wl22_9c6f\\msg\\file\\2025-08\\Version 2.0\\Version 2.0\\FormFiles\\CalCarbonEmission\\Frm_CalServiceAreaCarbonEmission.cs",
+              "RelativeDocumentMoniker": "FormFiles\\CalCarbonEmission\\Frm_CalServiceAreaCarbonEmission.cs",
+              "ToolTip": "D:\\\u5FAE\u4FE1\\xwechat_files\\wxid_5n32rtfco2wl22_9c6f\\msg\\file\\2025-08\\Version 2.0\\Version 2.0\\FormFiles\\CalCarbonEmission\\Frm_CalServiceAreaCarbonEmission.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "FormFiles\\CalCarbonEmission\\Frm_CalServiceAreaCarbonEmission.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T01:29:33.345Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Frm_Main.cs",
+              "DocumentMoniker": "D:\\\u5FAE\u4FE1\\xwechat_files\\wxid_5n32rtfco2wl22_9c6f\\msg\\file\\2025-08\\Version 2.0\\Version 2.0\\FormFiles\\Frm_Main.cs",
+              "RelativeDocumentMoniker": "FormFiles\\Frm_Main.cs",
+              "ToolTip": "D:\\\u5FAE\u4FE1\\xwechat_files\\wxid_5n32rtfco2wl22_9c6f\\msg\\file\\2025-08\\Version 2.0\\Version 2.0\\FormFiles\\Frm_Main.cs",
+              "RelativeToolTip": "FormFiles\\Frm_Main.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAAAIcAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T06:05:38.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CalCarbonEmission.cs",
+              "DocumentMoniker": "D:\\\u5FAE\u4FE1\\xwechat_files\\wxid_5n32rtfco2wl22_9c6f\\msg\\file\\2025-08\\Version 2.0\\Version 2.0\\Methods\\CalCarbonEmission.cs",
+              "RelativeDocumentMoniker": "Methods\\CalCarbonEmission.cs",
+              "ToolTip": "D:\\\u5FAE\u4FE1\\xwechat_files\\wxid_5n32rtfco2wl22_9c6f\\msg\\file\\2025-08\\Version 2.0\\Version 2.0\\Methods\\CalCarbonEmission.cs",
+              "RelativeToolTip": "Methods\\CalCarbonEmission.cs",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAEwEYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T01:48:43.121Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

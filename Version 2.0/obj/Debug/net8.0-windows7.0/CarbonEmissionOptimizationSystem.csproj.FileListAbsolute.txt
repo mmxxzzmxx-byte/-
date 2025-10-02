@@ -1,0 +1,246 @@
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.exe
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.deps.json
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.runtimeconfig.json
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.dll
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.pdb
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\Aspose.Cells.dll
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\BouncyCastle.Cryptography.dll
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\Enums.NET.dll
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\ExtendedNumerics.BigDecimal.dll
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\HarfBuzzSharp.dll
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\MathNet.Numerics.dll
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\Microsoft.IO.RecyclableMemoryStream.dll
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\NPOI.Core.dll
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\NPOI.OOXML.dll
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\NPOI.OpenXml4Net.dll
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\NPOI.OpenXmlFormats.dll
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\OpenTK.dll
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\OpenTK.GLControl.dll
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\ScottPlot.dll
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\ScottPlot.WinForms.dll
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\ICSharpCode.SharpZipLib.dll
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\SixLabors.Fonts.dll
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\SixLabors.ImageSharp.dll
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\SkiaSharp.dll
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\SkiaSharp.HarfBuzz.dll
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\SkiaSharp.Views.Desktop.Common.dll
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\SkiaSharp.Views.WindowsForms.dll
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\System.Security.Cryptography.Pkcs.dll
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\System.Security.Cryptography.Xml.dll
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\ZString.dll
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\linux-arm\native\libHarfBuzzSharp.so
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\linux-arm64\native\libHarfBuzzSharp.so
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\linux-musl-x64\native\libHarfBuzzSharp.so
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\linux-x64\native\libHarfBuzzSharp.so
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\osx\native\libHarfBuzzSharp.dylib
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\win-arm64\native\libHarfBuzzSharp.dll
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\libHarfBuzzSharp.dll
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\win-x86\native\libHarfBuzzSharp.dll
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\linux-arm\native\libSkiaSharp.so
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\linux-arm64\native\libSkiaSharp.so
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\linux-musl-x64\native\libSkiaSharp.so
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\linux-x64\native\libSkiaSharp.so
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\osx\native\libSkiaSharp.dylib
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\win-arm64\native\libSkiaSharp.dll
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\libSkiaSharp.dll
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\win-x86\native\libSkiaSharp.dll
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.csproj.AssemblyReference.cache
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_CalManagementCenterCarbonEmission.resources
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_CalServiceAreaCarbonEmission.resources
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_CalTollStationCarbonEmission.resources
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_ModelDesc.resources
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_OptimizationAlgorithm.resources
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_PlanningYearParameters.resources
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_PotentialEstimation.resources
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_SceneSettings.resources
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_EmissionFactor.resources
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_FuelConsumptionRate.resources
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_UnitConversion.resources
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_Login.resources
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_Main.resources
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_About.resources
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_ModelDescription.resources
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_CarbonEmissionVisualization.resources
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_ModifyTable.resources
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_PivotTable.resources
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_Plot.resources
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_ReadFile.resources
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_StatisticResult.resources
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_UserPrivilegeManagement.resources
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Properties.Resources.resources
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.csproj.GenerateResource.cache
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.AssemblyInfoInputs.cache
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.AssemblyInfo.cs
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.csproj.CoreCompileInputs.cache
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEm.65783E78.Up2Date
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.dll
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\obj\Debug\net8.0-windows7.0\refint\CarbonEmissionOptimizationSystem.dll
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.pdb
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.genruntimeconfig.cache
+D:\Users\Desktop\北交大\202402-吴老师\高速公路运营期管理服务设施碳排放计算软件\Version 2.0\obj\Debug\net8.0-windows7.0\ref\CarbonEmissionOptimizationSystem.dll
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.exe
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.deps.json
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.runtimeconfig.json
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.dll
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.pdb
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\Aspose.Cells.dll
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\BouncyCastle.Cryptography.dll
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\Enums.NET.dll
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\ExtendedNumerics.BigDecimal.dll
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\HarfBuzzSharp.dll
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\MathNet.Numerics.dll
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\Microsoft.IO.RecyclableMemoryStream.dll
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\NPOI.Core.dll
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\NPOI.OOXML.dll
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\NPOI.OpenXml4Net.dll
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\NPOI.OpenXmlFormats.dll
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\OpenTK.dll
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\OpenTK.GLControl.dll
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\ScottPlot.dll
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\ScottPlot.WinForms.dll
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\ICSharpCode.SharpZipLib.dll
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\SixLabors.Fonts.dll
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\SixLabors.ImageSharp.dll
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\SkiaSharp.dll
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\SkiaSharp.HarfBuzz.dll
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\SkiaSharp.Views.Desktop.Common.dll
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\SkiaSharp.Views.WindowsForms.dll
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\System.Security.Cryptography.Pkcs.dll
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\System.Security.Cryptography.Xml.dll
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\ZString.dll
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\linux-arm\native\libHarfBuzzSharp.so
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\linux-arm64\native\libHarfBuzzSharp.so
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\linux-musl-x64\native\libHarfBuzzSharp.so
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\linux-x64\native\libHarfBuzzSharp.so
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\osx\native\libHarfBuzzSharp.dylib
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\win-arm64\native\libHarfBuzzSharp.dll
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\libHarfBuzzSharp.dll
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\win-x86\native\libHarfBuzzSharp.dll
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\linux-arm\native\libSkiaSharp.so
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\linux-arm64\native\libSkiaSharp.so
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\linux-musl-x64\native\libSkiaSharp.so
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\linux-x64\native\libSkiaSharp.so
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\osx\native\libSkiaSharp.dylib
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\win-arm64\native\libSkiaSharp.dll
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\libSkiaSharp.dll
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\win-x86\native\libSkiaSharp.dll
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.csproj.AssemblyReference.cache
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_CalManagementCenterCarbonEmission.resources
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_CalServiceAreaCarbonEmission.resources
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_CalTollStationCarbonEmission.resources
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_ModelDesc.resources
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_OptimizationAlgorithm.resources
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_PlanningYearParameters.resources
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_PotentialEstimation.resources
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_SceneSettings.resources
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_EmissionFactor.resources
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_FuelConsumptionRate.resources
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_UnitConversion.resources
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_Login.resources
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_Main.resources
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_About.resources
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_ModelDescription.resources
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_CarbonEmissionVisualization.resources
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_ModifyTable.resources
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_PivotTable.resources
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_Plot.resources
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_ReadFile.resources
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_StatisticResult.resources
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_UserPrivilegeManagement.resources
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Properties.Resources.resources
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.csproj.GenerateResource.cache
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.AssemblyInfoInputs.cache
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.AssemblyInfo.cs
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.csproj.CoreCompileInputs.cache
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEm.65783E78.Up2Date
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.dll
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\refint\CarbonEmissionOptimizationSystem.dll
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.pdb
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.genruntimeconfig.cache
+D:\微信\xwechat_files\wxid_5n32rtfco2wl22_9c6f\msg\file\2025-08\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\ref\CarbonEmissionOptimizationSystem.dll
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.exe
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.deps.json
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.runtimeconfig.json
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.dll
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.pdb
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\Aspose.Cells.dll
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\BouncyCastle.Cryptography.dll
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\Enums.NET.dll
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\ExtendedNumerics.BigDecimal.dll
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\HarfBuzzSharp.dll
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\MathNet.Numerics.dll
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\Microsoft.IO.RecyclableMemoryStream.dll
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\NPOI.Core.dll
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\NPOI.OOXML.dll
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\NPOI.OpenXml4Net.dll
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\NPOI.OpenXmlFormats.dll
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\OpenTK.dll
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\OpenTK.GLControl.dll
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\ScottPlot.dll
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\ScottPlot.WinForms.dll
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\ICSharpCode.SharpZipLib.dll
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\SixLabors.Fonts.dll
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\SixLabors.ImageSharp.dll
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\SkiaSharp.dll
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\SkiaSharp.HarfBuzz.dll
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\SkiaSharp.Views.Desktop.Common.dll
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\SkiaSharp.Views.WindowsForms.dll
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\System.Security.Cryptography.Pkcs.dll
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\System.Security.Cryptography.Xml.dll
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\ZString.dll
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\linux-arm\native\libHarfBuzzSharp.so
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\linux-arm64\native\libHarfBuzzSharp.so
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\linux-musl-x64\native\libHarfBuzzSharp.so
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\linux-x64\native\libHarfBuzzSharp.so
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\osx\native\libHarfBuzzSharp.dylib
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\win-arm64\native\libHarfBuzzSharp.dll
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\libHarfBuzzSharp.dll
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\win-x86\native\libHarfBuzzSharp.dll
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\linux-arm\native\libSkiaSharp.so
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\linux-arm64\native\libSkiaSharp.so
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\linux-musl-x64\native\libSkiaSharp.so
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\linux-x64\native\libSkiaSharp.so
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\osx\native\libSkiaSharp.dylib
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\win-arm64\native\libSkiaSharp.dll
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\libSkiaSharp.dll
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\win-x86\native\libSkiaSharp.dll
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\bin\Debug\net8.0-windows7.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.csproj.AssemblyReference.cache
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_CalManagementCenterCarbonEmission.resources
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_CalServiceAreaCarbonEmission.resources
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_CalTollStationCarbonEmission.resources
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_ModelDesc.resources
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_OptimizationAlgorithm.resources
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_PlanningYearParameters.resources
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_PotentialEstimation.resources
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_SceneSettings.resources
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_EmissionFactor.resources
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_FuelConsumptionRate.resources
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_UnitConversion.resources
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_Login.resources
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_Main.resources
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_About.resources
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_ModelDescription.resources
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_CarbonEmissionVisualization.resources
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_ModifyTable.resources
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_PivotTable.resources
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_Plot.resources
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_ReadFile.resources
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_StatisticResult.resources
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Frm_UserPrivilegeManagement.resources
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.Properties.Resources.resources
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.csproj.GenerateResource.cache
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.GeneratedMSBuildEditorConfig.editorconfig
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.AssemblyInfoInputs.cache
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.AssemblyInfo.cs
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.csproj.CoreCompileInputs.cache
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEm.65783E78.Up2Date
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.dll
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\refint\CarbonEmissionOptimizationSystem.dll
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.pdb
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\CarbonEmissionOptimizationSystem.genruntimeconfig.cache
+e:\公路碳减排\Version 20250929\Version 2.0\Version 2.0\obj\Debug\net8.0-windows7.0\ref\CarbonEmissionOptimizationSystem.dll
